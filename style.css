@@ -1,0 +1,237 @@
+
+/* Basic Page Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Heading */
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Input Section */
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 15px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4c5fd5;
+}
+
+/* Task List */
+
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: #f3f3f3;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* Completed Task */
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.6;
+}
+
+/* Task Buttons */
+
+li button {
+    margin-left: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+/* Filter Section */
+
+.filter-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background-color: #eeeeee;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background-color: #667eea;
+    color: white;
+}
+
+.filter-btn:hover {
+    background-color: #4c5fd5;
+    color: white;
+}
+
+/* Task Counter */
+
+.task-counter {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.counter-box {
+    flex: 1;
+    background-color: #f3f3f3;
+    padding: 12px 5px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.counter-box h3 {
+    color: #667eea;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.counter-box p {
+    font-size: 12px;
+    margin: 0;
+    color: #555;
+}
+
+/* Responsive Design */
+
+/* Tablet Screens */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+}
+
+/* Mobile Screens */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 95%;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section input,
+    .input-section button {
+        width: 100%;
+    }
+
+    .filter-section {
+        flex-wrap: wrap;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 9px;
+    }
+
+    .task-counter {
+        gap: 5px;
+    }
+
+    .counter-box {
+        padding: 10px 3px;
+    }
+
+    .counter-box h3 {
+        font-size: 18px;
+    }
+
+    .counter-box p {
+        font-size: 10px;
+    }
+
+    li {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    li span {
+        width: 100%;
+    }
+
+    li button {
+        margin-left: 0;
+    }
+
+}
